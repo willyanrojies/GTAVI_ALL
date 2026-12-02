@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Outer Purple / Hot Magenta Neon Border Gradient -->
+    <linearGradient id="viOuterBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B1FA2" />
+      <stop offset="45%" stop-color="#C2188B" />
+      <stop offset="72%" stop-color="#FF2A9D" />
+      <stop offset="100%" stop-color="#8E24AA" />
+    </linearGradient>
+
+    <!-- Inner Glowing Gold-Orange & Neon Pink Tube Gradient (matching main logo) -->
+    <linearGradient id="viInnerNeonV" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFA726" />
+      <stop offset="30%" stop-color="#FF8F00" />
+      <stop offset="60%" stop-color="#FF2E93" />
+      <stop offset="88%" stop-color="#FFA726" />
+      <stop offset="100%" stop-color="#FFD54F" />
+    </linearGradient>
+
+    <linearGradient id="viInnerNeonI" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFA726" />
+      <stop offset="40%" stop-color="#FF8F00" />
+      <stop offset="70%" stop-color="#FF2E93" />
+      <stop offset="100%" stop-color="#FFB74D" />
+    </linearGradient>
+
+    <!-- Semi-Transparent Smoked Neon Glass Fill inside V and I -->
+    <linearGradient id="viGlassFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22123D" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#141030" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#3E1654" stop-opacity="0.38" />
+    </linearGradient>
+
+    <!-- Subtle Diagonal Glass Specular Reflection -->
+    <linearGradient id="viGlassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="35%" stop-color="#FF4DC4" stop-opacity="0.09" />
+      <stop offset="60%" stop-color="#141030" stop-opacity="0.0" />
+      <stop offset="100%" stop-color="#FFB951" stop-opacity="0.12" />
+    </linearGradient>
+
+    <!-- Neon Outer Glow Filter -->
+    <filter id="neonGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#FF2E93" flood-opacity="0.52" />
+      <feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#FFA726" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#neonGlow)">
+    <!-- 1. Semi-transparent Glass Interior of V and I -->
+    <path
+      d="M 18 46 L 154 46 L 196 174 L 238 46 L 494 46 L 494 466 L 356 466 L 356 96 L 198 466 Z"
+      fill="url(#viGlassFill)"
+    />
+    <path
+      d="M 18 46 L 154 46 L 196 174 L 238 46 L 494 46 L 494 466 L 356 466 L 356 96 L 198 466 Z"
+      fill="url(#viGlassSheen)"
+    />
+
+    <!-- 2. Unified Outer Purple/Magenta Neon Border of VI (continuous top bridge matching main logo) -->
+    <path
+      d="M 18 46 L 154 46 L 196 174 L 238 46 L 494 46 L 494 466 L 356 466 L 356 96 L 198 466 Z"
+      fill="none"
+      stroke="url(#viOuterBorder)"
+      stroke-width="14"
+      stroke-linejoin="miter"
+      stroke-miterlimit="10"
+    />
+
+    <!-- 3. Inner Glowing Orange-Gold-Pink Neon Border of V -->
+    <polygon
+      points="36,61 144,61 196,216 248,61 348,61 198,432"
+      fill="none"
+      stroke="url(#viInnerNeonV)"
+      stroke-width="11"
+      stroke-linejoin="miter"
+      stroke-miterlimit="10"
+    />
+    <!-- Inner Bright Core Highlight of V -->
+    <polygon
+      points="36,61 144,61 196,216 248,61 348,61 198,432"
+      fill="none"
+      stroke="#FFE082"
+      stroke-opacity="0.72"
+      stroke-width="3.5"
+      stroke-linejoin="miter"
+      stroke-miterlimit="10"
+    />
+
+    <!-- 4. Inner Glowing Orange-Gold-Pink Neon Border of I -->
+    <rect
+      x="371"
+      y="61"
+      width="108"
+      height="390"
+      fill="none"
+      stroke="url(#viInnerNeonI)"
+      stroke-width="11"
+      stroke-linejoin="miter"
+    />
+    <!-- Inner Bright Core Highlight of I -->
+    <rect
+      x="371"
+      y="61"
+      width="108"
+      height="390"
+      fill="none"
+      stroke="#FFE082"
+      stroke-opacity="0.72"
+      stroke-width="3.5"
+      stroke-linejoin="miter"
+    />
+  </g>
+</svg>
